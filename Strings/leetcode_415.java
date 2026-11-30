@@ -1,3 +1,7 @@
+/*
+    we cant make the number from string and hence we have to go
+    to the old school methods
+ */
 class Solution {
     public String addStrings(String num1, String num2) {
         int i = num1.length() - 1;
