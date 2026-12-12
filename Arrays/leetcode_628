@@ -1,0 +1,32 @@
+class Solution {
+    public int maximumProduct(int[] nums) {
+        boolean isNegative = false;
+        boolean allNegative = true;
+        Arrays.sort(nums);
+        for(int i = 0;i<nums.length ; i++)
+        {
+            if(nums[i]<0)
+            {
+                isNegative = true;
+                break;
+            }
+        }
+        for(int i = 0;i<nums.length ; i++)
+        {
+            if(nums[i]>0)
+            {
+                allNegative = false;
+            }
+        }
+        int answer = 1;
+        if(isNegative == false)
+        {
+            return nums[nums.length - 1]*nums[nums.length - 2] * nums[nums.length -3];
+        }
+        if(allNegative)
+        {
+            return nums[nums.length - 1] * nums[nums.length - 2] * nums[nums.length - 3];
+        }
+        return Math.max(nums[nums.length - 1] * nums[nums.length - 2] *  nums[nums.length - 3] , nums[0]*nums[1]*nums[nums.length - 1]);
+    }
+}
