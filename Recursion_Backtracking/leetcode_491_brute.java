@@ -1,3 +1,6 @@
+
+//here we are using classic recursion backtracking to generate 
+//subarrays
 import java.util.ArrayList;
 import java.util.List;
 
