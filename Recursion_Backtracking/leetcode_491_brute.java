@@ -10,7 +10,7 @@ class Solution {
             return;
         }
         for (int i = index; i < nums.length; i++) {
-            if (list.size() == 00 || nums[index] >= list.get(list.size() - 1)) {
+            if (list.size() == 00 || nums[i] >= list.get(list.size() - 1)) {
                 list.add(nums[i]);
             }
             if (!answer.contains(list) && list.size() >= 2) {
