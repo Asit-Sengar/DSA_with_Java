@@ -1,4 +1,7 @@
 
+/*
+    just use the simple algorithm
+ */
 class Solution {
     public int minDeletion(String s, int k) {
         int count = 0;
